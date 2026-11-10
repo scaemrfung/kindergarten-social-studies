@@ -190,3 +190,9 @@ a.card:hover{border-color:var(--border-strong);box-shadow:0 2px 10px rgba(42,37,
 .yt-meta{font-size:.9rem;margin:.6rem 0 0;line-height:1.45}
 @media (max-width:760px){.story-grid{grid-template-columns:1fr;gap:12px}}
 @media print{.yt{display:none}.story{border:1px solid #bbb}}
+.buy{margin:.2rem 0 .7rem}
+.buy a{font-weight:600}
+.story-note{font-size:.9rem;color:var(--muted);background:var(--gold-soft);border-radius:10px;padding:8px 12px}
+.bonus{font-size:.85rem;margin:.5rem 0 0;line-height:1.4}
+.bonus a{color:var(--muted)}
+.bonus a:hover{color:var(--primary)}
