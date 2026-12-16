@@ -2,7 +2,7 @@
    SITE_UPDATED is baked in at commit time (run tools/bake-updated.sh before committing),
    so pages make no GitHub API calls. If it is ever empty, the page's Last-Modified date is used. */
 (function () {
-  var SITE_UPDATED = "2026-12-02T15:33:17Z";
+  var SITE_UPDATED = "2026-12-16T15:56:19Z";
 
   function formatStamp(iso) {
     var d = new Date(iso);
